@@ -1,0 +1,1 @@
+TITLE-ABS-KEY("large language model*" OR LLM OR LLMs OR ChatGPT OR "language model agent*" OR "foundation model*") AND TITLE-ABS-KEY("constraint programming" OR "constraint satisfaction" OR "constraint model*" OR "constraint formulation*" OR MiniZinc OR CPMpy OR "CP-SAT" OR "CP solver*")

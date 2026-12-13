@@ -1,0 +1,25 @@
+ID,PDF_page,Reviewer_formulated_proposition,Verdict,Scope,Next_test
+P267,15,The two reported transport structures have identical arc counts.,Refuted,Direct count discrepancy,Compare projected feasible schedules to test semantic inequality separately.
+P248,14,The returned schedules matched under the stated criterion for all 150 runs.,Supported,Observed sample only,Search both differences for other permissible schedules before generalizing.
+P277,9,The particular models have identical feasible sets.,Open,Equality for the particular models remains open from the aggregates alone,Compare assignments in each direction after mapping. Review the authors’ structural evidence separately.
+P237,23,A particular rejected pair with unequal variable counts has different observable solution sets.,Open,The variable-count gate alone cannot decide this for a given pair,Project auxiliary variables before comparing assignments.
+P237,11,A particular coefficient mismatch reverses an order between feasible decisions.,Open,Coefficient comparison is insufficient,Seek a pair of feasible decisions whose weak order changes.
+P324,5,The given candidate and reference share all tied optima.,Open,Selected optimum only,Compare the symmetric difference of optimizer sets with both optima certified.
+P324,7,The candidate returned after a budget cutoff passed every check.,Open,Return policy alone,Inspect the termination flag and rerun outstanding checks on the exact returned version.
+P324,8,The full system achieved a higher observed success count in the reported ablation.,Supported,Aggregate within one comparison,Use the paired disagreement table and repeated trials for uncertainty.
+N15,26,The given candidate includes every intended solution.,Open,No reverse search in this specific check,Test candidate feasibility and search for a reference decision excluded by the candidate.
+E12,4,A candidate decision replayed successfully in the original has a feasible extension.,Supported,Conditional on the correct mapping and a conclusive feasible result,"To test all candidate decisions, search directly for an extra assignment."
+E12,13,The fourth attempt preserved every permitted decision in the candidate-to-original direction.,Refuted,Reported failed injection under the authors’ mapping,Archive the witness and the conclusive failure under fixed outputs.
+P235,15,The reported evaluation tracks infeasibility alongside contribution.,Supported,Tabulated evaluation design,"For a preservation promise, test retained solvability per originally feasible instance."
+P313,8,The translation has a general formal validation against a full MiniZinc semantics.,Open,The authors describe a supported subset and translation checks,Identify a formal semantics and prove or audit translation preservation for supported constructs.
+P313,19,At least 16 of the 30 considered theorems were proved by one or more models.,Supported,Reported lower bound,Review the remaining obligations for proofs or countermodels.
+P426,1,The particular reduced set is deletion-minimal.,Open,Inconsistency alone,"Delete each retained constraint separately and check satisfiability. For minimum size, search smaller sets."
+P541,4,Individual implication matching recognizes every logically equivalent list of equations.,Refuted,"Reviewer counterexample on report page 6, not a measured failure rate",Check both directions between conjunctions over the agreed variables.
+E8,6,The published decision procedure distinguishes UNKNOWN from certification.,Supported,Algorithm branch only,Inspect run logs to estimate inconclusive frequency.
+P537,8,The hybrid route uses different checks for positive and negative decisions.,Supported,Method description,Report performance by route and label including unknowns.
+P773,8,Exactly 51 distinct puzzles were affected by UNSAT.,Open,Events span attempts,Group events by unique problem identifier.
+P775,2,94.46 percent is a rounded single unweighted proportion with denominator 2100.,Refuted,"Arithmetic interpretation only, not the authors’ underlying performance","Obtain effective denominators, exclusions and aggregation weights."
+P184,20,Disagreement with expert checks occurs in both audited strata.,Supported,Study-specific design weights,Reproduce with independently judged cases before extending to other domains.
+P761,24,The LLM runs on every instance regardless of the baseline result.,Refuted,Explicit baseline-first selection,Use the complete task roster to estimate overall incremental benefit.
+P066,2,The merged model is consistent across all scopes.,Open,Scope-limited checks,"Check a merged model while preserving identifier, time and scope semantics."
+E6,1,The generator achieves the same accuracy as the judge on the target problem families.,Open,The judged examples are a separate evaluation population,Sample outputs from the specified generator and label them against the reference.

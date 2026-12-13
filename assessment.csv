@@ -1,0 +1,287 @@
+ID,Stream,Code,Disposition,Focused_review,Decision_basis,Pages,Source
+E1,Supplement,M,Solver formulation,Yes,SMT compares formulas over a shared signature. Reference interpretation and symbol alignment remain assumptions.,13 14,https://aclanthology.org/2026.emnlp-main.568.pdf
+E10,Supplement,A,Transfer only,"No, inherited",Assess statement autoformalization against benchmarks,1,https://aclanthology.org/2025.emnlp-main.907.pdf
+E11,Supplement,A,Transfer only,"No, inherited",Separate typing and semantic failures,1,https://arxiv.org/pdf/2606.28013v1
+E12,Supplement,R,Modification or auxiliary condition,Yes,An invalid replay refutes the candidate. Successful replay cannot rule out loss of other solutions.,4 5 13,https://arxiv.org/pdf/2608.08127v2
+E2,Supplement,B,Background,"No, inherited",Context or illustration. No separately attributable eligible experiment established in the checked material.,,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7204798
+E3,Supplement,B,Background,"No, inherited",Context or illustration. No separately attributable eligible experiment established in the checked material.,,https://arxiv.org/pdf/2605.20849v1
+E4,Supplement,B,Background,"No, inherited",Context or illustration. No separately attributable eligible experiment established in the checked material.,,https://www.jair.org/index.php/jair/article/download/21207/27334
+E5,Supplement,B,Background,"No, inherited",Context or illustration. No separately attributable eligible experiment established in the checked material.,,https://www.ijcai.org/proceedings/2025/1155.pdf
+E6,Supplement,J,Assessment or mapping,Yes,The evaluated objects are judge verdicts across formats. Do not count verdict accuracy as generation accuracy.,1 5 9,https://aclanthology.org/2026.emnlp-main.1648.pdf
+E7,Supplement,A,Transfer only,"No, inherited",Distinguish projected relations across representations,1,https://arxiv.org/pdf/2607.29431v1
+E8,Supplement,J,Assessment or mapping,Yes,The proposed alignment enters solver certification. Page 1 distinguishes exact order checks from tolerance-based nonlinear tests. Page 6 separates unknown.,1 6 8,https://aclanthology.org/2026.findings-emnlp.1886.pdf
+E9,Supplement,A,Transfer only,"No, inherited",Use falsification batteries and characterize detection limits,1,https://arxiv.org/pdf/2607.16646v2
+N1,Supplement,A,Transfer only,"No, inherited",Intentional infeasibility serves as a diagnostic,4,https://arxiv.org/pdf/2602.15983v6
+N10,Supplement,A,Transfer only,"No, inherited",Evaluate exact reformulation,1,https://arxiv.org/pdf/2510.15969v2
+N11,Supplement,A,Transfer only,"No, inherited",Diagnose infeasibility,1,https://arxiv.org/pdf/2308.12923v1
+N12,Supplement,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://arxiv.org/pdf/2602.01090v1
+N13,Supplement,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://arxiv.org/pdf/2509.12643v4
+N14,Supplement,B,Background,"No, inherited",Context or illustration. No separately attributable eligible experiment established in the checked material.,,https://arxiv.org/pdf/2507.03637v1
+N15,Supplement,J,Assessment or mapping,Yes,A counterexample falsifies rule satisfaction. Even perfect implication does not detect every overrestriction. Page 26 gives the query.,2 12 14 26,https://arxiv.org/pdf/2612.02965v1
+N2,Supplement,A,Transfer only,"No, inherited",Separate execution infeasibility from root cause,11,https://arxiv.org/pdf/2605.23966v1
+N3,Supplement,A,Transfer only,"No, inherited",Use CP-SAT for coloring reference labels,1 24,https://arxiv.org/pdf/2604.01455v1
+N4,Supplement,A,Transfer only,"No, inherited",Generate validation tests,1,https://arxiv.org/pdf/2511.16383v2
+N5,Supplement,A,Transfer only,"No, inherited",Assess equivalence via mappings,1,https://arxiv.org/pdf/2502.14760v2
+N6,Supplement,A,Transfer only,"No, inherited",Separate nonexecution and feasible errors from infeasibility,1,https://arxiv.org/pdf/2611.33351v1
+N7,Supplement,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://arxiv.org/pdf/2602.22465v2
+N8,Supplement,A,Transfer only,"No, inherited",Illustrated pipeline and worked model,6 7,https://arxiv.org/pdf/2308.01589v1
+N9,Supplement,A,Transfer only,"No, inherited",Verify data used for model generation,1,https://arxiv.org/pdf/2508.03117v1
+P004,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26d/liu26d.pdf
+P005,Scopus,A,Transfer only,"No, inherited",Track refinement over iterations,5,https://aclanthology.org/2024.emnlp-main.172.pdf
+P008,Scopus,R,Modification or auxiliary condition,Yes,The solver checks invariant obligations. This is a generated condition on an existing program and not a full source translation.,2 3 5,https://chentaolue.github.io/pub-papers/ASE24.pdf
+P013,Scopus,A,Transfer only,"No, inherited",Discuss graph comparison and aggregate metrics,27,https://doi.org/10.1109/ACCESS.2025.3618987
+P017,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://ojs.aaai.org/index.php/AAAI/article/download/40699/44660
+P026,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2410.13213
+P042,Scopus,A,Transfer only,"No, inherited",Record correction effort alongside accuracy,1,https://arxiv.org/pdf/2406.06555
+P045,Scopus,M,Solver formulation,Yes,Use the Z3 subset of the tool comparison. Report successful execution separately from answer accuracy.,1 4 5,https://aclanthology.org/2024.alta-1.4.pdf
+P049,Scopus,A,Transfer only,"No, inherited",Use model checking to validate properties,3,https://arxiv.org/pdf/2509.11572
+P059,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://ojs.aaai.org/index.php/AAAI/article/download/36983/40945
+P066,Scopus,I,Compiled or hybrid,Yes,Use the solver-activation evaluation separately from text extraction. It does not demonstrate consistency across all scopes.,2 3 16,https://doi.org/10.1016/j.nucengdes.2026.115242
+P067,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://ojs.aaai.org/index.php/AAAI/article/download/39379/43340
+P069,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2510.22192
+P073,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2505.11792
+P077,Scopus,M,Solver formulation,Yes,Report solver answer agreement on CP problems. Keep formulation fidelity open.,6 8 9,https://aclanthology.org/2025.emnlp-main.809.pdf
+P087,Scopus,I,Compiled or hybrid,Yes,IDP-Z3 uses the generated vocabulary and formulas. Performance varies with the language model.,4 8 10,https://arxiv.org/pdf/2501.14540
+P106,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2510.02047
+P110,Scopus,V,Extended scope only,Yes,Table 4 isolates a solver-backed branch. Use formalized statements only and separate them from the proof-search outcome.,7 8,https://aclanthology.org/2024.naacl-long.416.pdf
+P118,Scopus,A,Transfer only,"No, inherited",Recheck variables and dimensions after repairs,1 31,https://arxiv.org/pdf/2601.21372
+P119,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.1016/j.cie.2026.112079
+P126,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://roars.dev/pubs/doan2025ai.pdf
+P127,Scopus,M,Solver formulation,Yes,Separate MiniZinc syntax success from a solution matching ground truth.,10 18 23,https://mdpi-res.com/d_attachment/applsci/applsci-15-06518/article_deploy/applsci-15-06518.pdf
+P131,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1016/j.knosys.2026.116917
+P135,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://www.nature.com/articles/s41598-025-27495-8_reference.pdf
+P143,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/OJCOMS.2026.3746896
+P145,Scopus,M,Solver formulation,Yes,The authors explicitly delimit the experiment to compilation. Keep entity recognition separate.,5 25,https://doi.org/10.1007/s10601-024-09376-5
+P151,Scopus,X,Exclude,Yes,Z3 validates items generated by the challenge construction procedure. The scored answers and explanations on page 8 do not isolate LLM-generated solver formulas.,6 8,https://arxiv.org/pdf/2508.01263
+P155,Scopus,A,Transfer only,Yes,Success requires execution and a feasible solution. OR-Tools and Gurobi appear separately on page 12. The available text does not establish the OR-Tools backend. Revisit if an implementation identifies CP.,10 12 13,https://arxiv.org/pdf/2609.00859
+P156,Scopus,X,Exclude,Yes,The agents provide heuristic rankings to a solver-encoded objective. No generation of the model structure demonstrated in the evaluated plan selection.,6,https://dl.acm.org/doi/10.1145/3839495
+P157,Scopus,M,Solver formulation,Yes,Only the analytical reasoning route is assigned to Z3 here. Keep whole-system aggregates separate.,15 17,https://raw.githubusercontent.com/mlresearch/v306/main/assets/tian26m/tian26m.pdf
+P158,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2602.10450
+P159,Scopus,A,Transfer only,"No, inherited",Compare stepwise validation in modeling,1 17,https://doi.org/10.18653/v1/2025.findings-emnlp.691
+P165,Scopus,A,Transfer only,"No, inherited",Audit automatic scoring against manual evaluation,13,https://arxiv.org/pdf/2604.19000
+P166,Scopus,A,Transfer only,"No, inherited",Check constraint satisfaction with an automatic checker,13,https://doi.org/10.1016/j.robot.2026.105480
+P168,Scopus,M,Solver formulation,Yes,Grouping answers by meaning measures uncertainty. It does not compare all SMT assignments.,3 5 7 25,https://papers.neurips.cc/paper_files/paper/2025/file/30ff6279fb18304d3eac481970157430-Paper-Conference.pdf
+P171,Scopus,A,Transfer only,"No, inherited",Distinguish extraction and iterative proof checking,2 3,https://aclanthology.org/2025.acl-long.867.pdf
+P174,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://mdpi-res.com/d_attachment/applsci/applsci-14-08184/article_deploy/applsci-14-08184.pdf
+P177,Scopus,A,Transfer only,"No, inherited",Classify semantic failures and assess annotations,3 10 22,https://arxiv.org/pdf/2607.04655
+P180,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://arxiv.org/pdf/2502.05567
+P184,Scopus,A,Transfer only,"No, inherited",Human audit identifies errors among both accepted and rejected programs,1 20,https://doi.org/10.1016/j.engappai.2026.116810
+P189,Scopus,I,Compiled or hybrid,Yes,The Choco library handles generated CSP representations. Task-level gains combine modeling and reasoning.,4 12,https://aclanthology.org/2025.findings-emnlp.696.pdf
+P191,Scopus,M,Solver formulation,Yes,The largest equivalence class can contain a shared error. The grouping is not a comparison against independent ground truth.,1 3 4 6,https://arxiv.org/pdf/2410.08047
+P197,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://arxiv.org/pdf/2607.04854
+P202,Scopus,M,Solver formulation,Yes,Separate Z3 generation from Python code results when comparing prompts.,2 4 5,https://doi.org/10.1109/IRASET68627.2026.11538595
+P206,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://dl.acm.org/doi/10.1145/3821725.3821792
+P207,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2402.10172
+P211,Scopus,V,Extended scope only,Yes,E3 checks both directions with SMT. Approximate matching on page 7 is a different measure.,6 7,https://arxiv.org/pdf/2405.17216
+P212,Scopus,R,Modification or auxiliary condition,Yes,Only the formula-producing stage qualifies. Type checks and subsequent speed gains do not prove semantic equivalence.,4 7,https://ojs.aaai.org/index.php/AAAI/article/download/38445/42407
+P217,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://mdpi-res.com/d_attachment/buildings/buildings-14-02511/article_deploy/buildings-14-02511.pdf
+P218,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://mdpi-res.com/d_attachment/applsci/applsci-16-08443/article_deploy/applsci-16-08443.pdf
+P226,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://pure.hw.ac.uk/ws/portalfiles/portal/178533228/1-s2.0-S0043135426014351-main.pdf
+P233,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://link.springer.com/content/pdf/10.1007/s11053-026-10750-8.pdf
+P235,Scopus,R,Modification or auxiliary condition,Yes,Table 1 accounts for infeasibility caused by streamlining. Retain losses along with search benefits.,2 5 8 15 18,https://jair.org/index.php/jair/article/download/18965/27237
+P237,Scopus,M,Solver formulation,Yes,The algorithm tests the disjunction of the two feasible-set differences after a variable-count gate.,11 22 23,https://drops.dagstuhl.de/storage/00lipics/lipics-vol307-cp2024/LIPIcs.CP.2024.20/LIPIcs.CP.2024.20.pdf
+P238,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://pure-oai.bham.ac.uk/ws/files/313209876/Final_submited_version.pdf
+P240,Scopus,M,Solver formulation,Yes,Record whether the model runs separately from correctness when wording changes.,3 4 5,https://arxiv.org/pdf/2511.14334v2
+P242,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.2196/67747
+P245,Scopus,A,Transfer only,"No, inherited",Use deterministic modules to localize violations,2,https://doi.org/10.1016/j.aei.2026.105299
+P246,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://dl.acm.org/doi/10.1145/3814574.3816751
+P247,Scopus,R,Modification or auxiliary condition,Yes,Six problem families provide search evidence. Link comparisons to the expanded report P235.,3 4 5,https://doi.org/10.1109/NSE66660.2025.00010
+P248,Scopus,I,Compiled or hybrid,Yes,Compare task membership and times under the same solver settings. Judge scoring on the DSL is a separate check.,12 13 14,https://doi.org/10.1016/j.infsof.2026.108326
+P252,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/GAIIS69281.2026.11519182
+P253,Scopus,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://arxiv.org/pdf/2402.11903
+P257,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ISBDAS69350.2026.11484408
+P258,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://mdpi-res.com/d_attachment/ai/ai-07-00294/article_deploy/ai-07-00294.pdf
+P260,Scopus,X,Exclude,Yes,The LLM scores tolerance after deterministic inconsistency detection. This verdict concerns acceptance of a discrepancy rather than validity of a generated formulation.,1 16,https://mdpi-res.com/d_attachment/technologies/technologies-14-00703/article_deploy/technologies-14-00703.pdf
+P261,Scopus,A,Transfer only,"No, inherited",Feed programmatic feasibility failures into repair,2,https://doi.org/10.1109/TASE.2026.3727075
+P264,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.3233/FAIA260665
+P267,Scopus,M,Solver formulation,Yes,The same objective can coexist with different process structure. Do not estimate prevalence from this example.,6 7 15,https://doi.org/10.1016/j.jmsy.2026.08.009
+P270,Scopus,M,Solver formulation,Yes,Z3 samples satisfying assignments for the chosen formula. Validator acceptance tests sampled soundness and cannot identify all missing assignments.,4 5,https://doi.org/10.1109/ICSME64153.2025.00059
+P271,Scopus,X,Exclude,Yes,The learned system approximates the MAP objective of a predefined probabilistic CSP. Prediction of actions under fixed factors does not establish generation of those factors.,5 9,https://doi.org/10.1016/j.jobe.2026.116170
+P275,Scopus,I,Compiled or hybrid,Yes,The generated representation is checked as a CSP on page 3. Its consistency rules are supplied by the system. Do not credit rule design to the LLM.,1 2 3 6,https://dl.acm.org/doi/10.1145/3829641.3829667
+P276,Scopus,A,Transfer only,"No, inherited",Check requirements deterministically against code,1,https://arxiv.org/pdf/2608.28880
+P277,Scopus,M,Solver formulation,Yes,Structural review and matching counts or objectives supply partial evidence only.,8 9,https://doi.org/10.1109/FLLM67465.2025.11390901
+P279,Scopus,M,Solver formulation,Yes,Testing the repaired artifact demonstrates behavior on selected cases only.,2 3 9,https://ceur-ws.org/Vol-3812/paper13.pdf
+P283,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://www.iajit.org/downloadfile/5453
+P287,Scopus,R,Modification or auxiliary condition,Yes,Compare streamliners by instance performance. Restriction may remove feasible alternatives.,1 11,https://drops.dagstuhl.de/storage/00lipics/lipics-vol340-cp2025/LIPIcs.CP.2025.36/LIPIcs.CP.2025.36.pdf
+P301,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://dl.acm.org/doi/10.1145/3770855.3818181
+P303,Scopus,M,Solver formulation,Yes,CP-SAT participates in the acquisition procedure. Classifier accuracy must not substitute for recovered-constraint accuracy.,6 8 13,https://www.jair.org/index.php/jair/article/download/19277/27266
+P307,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://arxiv.org/pdf/2503.11951
+P311,Scopus,M,Solver formulation,Yes,"Preserve the distinctions between valid outputs, errors and infeasibility. Use v1 for the indexed experiment.",3 5,https://arxiv.org/pdf/2506.06052v1
+P312,Scopus,M,Solver formulation,Yes,Generated planning code includes Z3 constraints on page 3. Final pass rate covers the complete workflow.,2 3 8,https://doi.org/10.1109/ICWS72778.2026.00168
+P313,Scopus,R,Modification or auxiliary condition,Yes,Sixteen is a lower bound on valid theorems among thirty. A missed proof does not establish invalidity.,3 8 19,https://drops.dagstuhl.de/storage/00lipics/lipics-vol379-cp2026/LIPIcs.CP.2026.17/LIPIcs.CP.2026.17.pdf
+P314,Scopus,A,Transfer only,"No, inherited",Check continuous constraints by sampling or optimization,1 5,https://arxiv.org/pdf/2406.05572
+P315,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1007/s11432-026-5058-0
+P320,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/IJCNN69854.2026.11729444
+P322,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://www.nature.com/articles/s44387-026-00110-5_reference.pdf
+P324,Scopus,M,Solver formulation,Yes,"Separate feasible-set checks, selected-optimum comparison and lightweight testing. Do not conflate return on budget with verified acceptance.",1 5 7 8 9,https://doi.org/10.3233/FAIA260737
+P340,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://yhhan.com/PDFs/ModuPlace_paper.pdf
+P345,Scopus,A,Transfer only,"No, inherited",Evaluate constraint completeness with a geometric solver,4,https://arxiv.org/pdf/2504.13178
+P349,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1080/00207543.2026.2732141
+P350,Scopus,I,Compiled or hybrid,Yes,Derived facts can disable assignments or alter cost through compiled constraints. Page 18 replays generated proposals in simulation. Use only rule-derived changes. Exclude the fixed structured-input baseline from generation counts.,2 6 9 13 18,https://mdpi-res.com/d_attachment/machines/machines-14-01186/article_deploy/machines-14-01186.pdf
+P353,Scopus,M,Solver formulation,Yes,Four negative tasks each have five runs. Keep backend-specific evidence separate.,8 9,https://drops.dagstuhl.de/storage/00lipics/lipics-vol341-sat2025/LIPIcs.SAT.2025.30/LIPIcs.SAT.2025.30.pdf
+P354,Scopus,A,Transfer only,"No, inherited",Separate detection from successful correction,9,https://arxiv.org/pdf/2407.20513
+P356,Scopus,M,Solver formulation,Yes,Precision and recall measure coverage at two levels. Separate successful compilation.,11 17,https://arxiv.org/pdf/2312.06908v3
+P360,Scopus,M,Solver formulation,Yes,Human review covers constraint and objective alignment. Keep mapped solution checks separate.,6,https://satcpdp25.github.io/submissions/satcpdp-25_paper_24.pdf
+P368,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://ojs.aaai.org/index.php/AAAI-SS/article/download/42601/50161
+P374,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ICSP69961.2026.11540766
+P379,Scopus,M,Solver formulation,Yes,Report attempt budget alongside pass rate. Parsing and native compilation measure different properties.,7 11 13,https://mdpi-res.com/d_attachment/software/software-05-00033/article_deploy/software-05-00033.pdf
+P388,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/CONECCT68978.2026.11700760
+P390,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://arxiv.org/pdf/2602.07083
+P391,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://doi.org/10.1016/j.knosys.2025.113564
+P392,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ICWITE70404.2026.11764494
+P393,Scopus,X,Exclude,Yes,The LLM maps imports to packages. Version consistency is handled by the solver. A mapping error changes input data. No generated constraint rule established.,3 4,https://arxiv.org/pdf/2605.11772
+P394,Scopus,M,Solver formulation,Yes,Test-driven feedback supports repair only for exercised cases.,2 3,https://ceur-ws.org/Vol-4149/paper4.pdf
+P396,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://arxiv.org/pdf/2606.11113
+P399,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ICAISET66439.2026.11541537
+P402,Scopus,A,Transfer only,"No, inherited",Separate diagnosis and repair,1 21,https://mdpi-res.com/d_attachment/energies/energies-19-03817/article_deploy/energies-19-03817.pdf
+P407,Scopus,I,Compiled or hybrid,Yes,Assess distributional correspondence separately for valid programs. SMT consistency alone need not recover the scene.,3 20,https://arxiv.org/pdf/2609.23342
+P409,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/CoDIT70676.2026.11630907
+P414,Scopus,R,Modification or auxiliary condition,Yes,The reported penalty combines invalid and infeasible results. Do not interpret it as a pure infeasibility rate.,4 5,https://doi.org/10.1109/CASE69030.2026.11704187
+P415,Scopus,A,Transfer only,"No, inherited",Transfer the distinction between restriction and preservation,1,https://eptcs.web.cse.unsw.edu.au/paper.cgi?ICLP2026.19.pdf
+P419,Scopus,A,Transfer only,Yes,SMT enumerates program mutations for debugging. The repair target is ASP. Keep as a comparison for program repair. Do not count the mutation enumerator as an LLM-generated SMT model.,1 4,https://arxiv.org/pdf/2410.20962
+P426,Scopus,R,Modification or auxiliary condition,Yes,Separate recovery of minimal subsets from continued inconsistency after reduction.,1 7 10,https://aashishyadavally.github.io/assets/pdf/pub-icse2025-%282%29.pdf
+P431,Scopus,B,Background,"No, inherited",Context or illustration. No separately attributable eligible experiment established in the checked material.,28 29,https://doi.org/10.1016/B978-0-443-30046-2.00002-8
+P433,Scopus,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://dl.acm.org/doi/10.1145/3789692.3789854
+P435,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.1016/j.ssci.2026.107233
+P436,Scopus,B,Background,"No, inherited",Context or illustration. No separately attributable eligible experiment established in the checked material.,,https://link.springer.com/content/pdf/10.1007/978-3-032-17163-4.pdf
+P437,Scopus,M,Solver formulation,Yes,Credit the hybrid development process. No isolated effect of ChatGPT follows.,2 4,https://doi.org/10.1002/hkj2.70061
+P442,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.1016/j.eswa.2026.134792
+P445,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26da/yang26da.pdf
+P451,Scopus,A,Transfer only,Yes,GPT-4o identifies variables. Six predefined patterns instantiate constraints in MiniZinc for Chuffed. Variable extraction alone does not show that the LLM composed the relations. Use as a boundary case.,2 4 5 6,https://arxiv.org/pdf/2607.09338
+P452,Scopus,M,Solver formulation,Yes,Conflict feedback can prompt a modified request. Separate repaired-task outcomes from satisfaction of the original.,1 3 6 8,https://aclanthology.org/2025.naacl-long.176.pdf
+P457,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://ojs.aaai.org/index.php/AAAI/article/download/41212/45173
+P461,Scopus,M,Solver formulation,Yes,Report accuracy among executable samples with execution rate. Restrict to the SAT and CP arms.,2 5 8,https://aclanthology.org/2023.findings-emnlp.248.pdf
+P463,Scopus,R,Modification or auxiliary condition,Yes,The generated invariant has solver syntax and can trigger parser feedback. Separate parsing from discharge of verification conditions. Use the available manuscript only. Preserve a separate invariant stratum with P008.,1 2 3,https://arxiv.org/pdf/2508.00419
+P464,Scopus,I,Compiled or hybrid,Yes,The same extracted rules feed several representations. Compare the CNF arm without treating representations as independent generations.,3 10 25,https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1922508/pdf
+P467,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://ojs.aaai.org/index.php/AAAI/article/download/29750/31290
+P468,Scopus,I,Compiled or hybrid,Yes,The symbolic decision depends on extracted structure. Whole-ensemble results cannot be assigned to Z3 alone.,6,https://aclanthology.org/2026.semeval-1.329.pdf
+P469,Scopus,V,Extended scope only,Yes,Encoded policy checks evaluate candidate edits. Limit the claim to the checked policy behavior.,1 2 3,https://arxiv.org/pdf/2512.09957
+P470,Scopus,X,Exclude,Yes,Z3 checks the proposed schedule against a fixed verifier. The schedule is a witness. The study does not demonstrate generated constraints in this arm.,2 11 17,https://mdpi-res.com/d_attachment/applsci/applsci-16-11408/article_deploy/applsci-16-11408.pdf
+P471,Scopus,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://conferences.sigcomm.org/hotnets/2025/papers/hotnets25-final217.pdf
+P473,Scopus,X,Exclude,Yes,The intermediate transformation supports explanations and answers. No explicit eligible solver translation or independently checked formulation established.,1 3,https://aclanthology.org/2025.acl-long.843.pdf
+P476,Scopus,V,Extended scope only,Yes,The generated specifications reach verification on page 4. Preserve the specification arm only. Simulator results are downstream.,4 6,https://dl.acm.org/doi/10.1145/3831600.3831609
+P478,Scopus,M,Solver formulation,Yes,Random inputs pass schema guards after seed calibration. Unseen inputs remain open.,8,https://doi.org/10.1145/3786583.3786917
+P479,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://ojs.aaai.org/index.php/ICAPS/article/download/42851/50411
+P482,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://arxiv.org/pdf/2403.06294
+P483,Scopus,M,Solver formulation,Yes,Inspection compares formalization to source. The cited procedure says reviewers did not edit the outputs.,2 7 9,https://arxiv.org/pdf/2601.06181v1
+P484,Scopus,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://dl.acm.org/doi/10.1145/3779212.3790152
+P487,Scopus,A,Transfer only,"No, inherited",Compare sampled and exhaustive evaluation,1,https://mdpi-res.com/d_attachment/ai/ai-07-00267/article_deploy/ai-07-00267.pdf
+P489,Scopus,M,Solver formulation,Yes,Use the fixer comparison as a conditional refinement result. Retrieval and translation remain part of the pipeline.,2 4 5,https://aclanthology.org/2025.findings-acl.126.pdf
+P490,Scopus,V,Extended scope only,Yes,Harness refinement is LLM-assisted. Mutation detection and SMT backend choice measure different properties.,2 3,https://arxiv.org/pdf/2606.21451
+P491,Scopus,I,Compiled or hybrid,Yes,The query tests whether conditions and encoded response facts permit a violation. Page 5 flags clause-extraction ambiguity. UNSAT is conditional on the extracted policy and response semantics. Simulation evidence only.,1 3 5,https://doi.org/10.1109/ECAI69016.2026.11613679
+P493,Scopus,M,Solver formulation,Yes,Use the ablation as pipeline performance. It does not identify model equivalence.,4 5,https://doi.org/10.1109/ICAICE68195.2025.11382455
+P494,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://aclanthology.org/2026.findings-acl.415.pdf
+P496,Scopus,M,Solver formulation,Yes,The LLM translates assertions into SMT. Enumeration targets violations. Page 7 compares test generation. Program-level contract satisfaction remains separate.,2 5 7,https://aclanthology.org/2026.findings-acl.2112.pdf
+P497,Scopus,I,Compiled or hybrid,Yes,Precision and recall coexist with indeterminate results. Bounded evidence must retain its domain limit.,2 3 4 14,https://doi.org/10.1016/j.array.2026.100939
+P499,Scopus,M,Solver formulation,Yes,Formal step verification contributes to final accuracy. Keep end-to-end answers separate from translation validity.,1 6 7,https://aclanthology.org/2025.tacl-1.61.pdf
+P500,Scopus,M,Solver formulation,Yes,The authors identify translation errors as a threat to the verifier. Correct execution alone cannot resolve them.,3 6,https://doi.org/10.1109/ICWS67624.2025.00031
+P501,Scopus,M,Solver formulation,Yes,Keep local formula validity separate from correct dialogue interpretation.,1 2 5,https://arxiv.org/pdf/2507.20491
+P502,Scopus,V,Extended scope only,Yes,The LLM supplies interface properties translated to Z3Py. Keep these separate from the overall proof workflow.,1 2,https://agra.informatik.uni-bremen.de/doc/konf/DAC2024_KQ.pdf
+P505,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://aclanthology.org/2025.findings-acl.656.pdf
+P506,Scopus,M,Solver formulation,Yes,An inconsistent subset diagnoses a conflict within translated formulas. Check source interpretation separately.,2 3 4,https://www.researchgate.net/profile/Mo-Fazelnia/publication/383395498_Translation_Titans_Reasoning_Challenges_Satisfiability-Aided_Language_Models_for_Detecting_Conflicting_Requirements/links/66f896a4f599e0392fa9a963/Translation-Titans-Reasoning-Challenges-Satisfiability-Aided-Language-Models-for-Detecting-Conflicting-Requirements.pdf
+P508,Scopus,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://link.springer.com/content/pdf/10.1007/s44230-026-00174-1.pdf
+P509,Scopus,A,Transfer only,Yes,LLM-generated implicit premises are text. A separate AMR parser and deterministic translator produce solver formulas. Keep for transfer only.,5 9,https://arxiv.org/pdf/2603.06114
+P510,Scopus,M,Solver formulation,Yes,"Parsing, repair and validity accuracy are separate outcomes. Preserve model-specific results.",2 4 11,https://philosophy.tabrizu.ac.ir/article_22498_ddf4961739d489ecf93bca81b98423c6.pdf
+P511,Scopus,M,Solver formulation,Yes,The alternative Z3 pipeline increases content effect. Keep this adverse result distinct from the primary parser.,4 5,https://aclanthology.org/2026.semeval-1.17.pdf
+P518,Scopus,I,Compiled or hybrid,Yes,The o3 parser converts facts and steps into FOL. Hybrid scoring combines formal evidence and language judgments.,1 6 19,https://aclanthology.org/2026.findings-acl.516.pdf
+P519,Scopus,I,Compiled or hybrid,Yes,Evidence supports a solver-facing extraction stage only. No separate estimate of extraction accuracy is used.,2 7,https://doi.org/10.1109/DSA63982.2024.00036
+P520,Scopus,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://arxiv.org/pdf/2505.13452
+P522,Scopus,I,Compiled or hybrid,Yes,Generated Dafny predicates encode facts. Aggregated oversight includes a semantic judge and cannot be isolated as SMT accuracy.,4 13,https://arxiv.org/pdf/2602.11136
+P528,Scopus,A,Transfer only,Yes,A pretrained AMR parser and formal rewriting supply SAT input. No separable generative LLM formulation established.,1 2 3,https://doi.org/10.1109/ICTAI66417.2025.00038
+P534,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://aclanthology.org/2024.emnlp-demo.25.pdf
+P535,Scopus,I,Compiled or hybrid,Yes,Few-shot translation supplies structured English for a grammar and Z3. Check translation outcomes separately from consistency.,1 8 10,https://www.se-rwth.de/publications/Leveraging-Natural-Language-Processing-for-a-Consistency-Checking-Toolchain-of-Automotive-Requirements.pdf
+P536,Scopus,A,Transfer only,"No, inherited",Z3 feasibility filter precedes ranking,8,https://doi.org/10.1109/TC.2026.3732693
+P537,Scopus,M,Solver formulation,Yes,Hybrid verification uses Python for strings and SMT for negative decisions. Preserve UNKNOWN as a separate outcome.,3 4 5 8,https://arxiv.org/pdf/2506.16639v1
+P538,Scopus,M,Solver formulation,Yes,Use task-specific Z3 results. Prover9 and Prolog supply comparators only.,2 6,https://doi.org/10.1007/s11245-026-10431-4
+P540,Scopus,M,Solver formulation,Yes,Assess translation consistency under variation. Use only the Python-Constraint arm for direct evidence.,1 5 7,https://arxiv.org/pdf/2506.04575
+P541,Scopus,M,Solver formulation,Yes,The experiment compares lists using mutual entailment of individual equations. Page 10 gives the matching algorithm. Avoid generalizing to full conjunction equivalence.,4 5 10,https://arxiv.org/pdf/2505.10966
+P542,Scopus,I,Compiled or hybrid,Yes,Standardized forms are parsed to Z3. Separate correctness of answers from faithfulness of reasoning.,1 9,https://arxiv.org/pdf/2509.12645
+P543,Scopus,A,Transfer only,"No, inherited",Examine syntax under grammar control,4 7,https://aclanthology.org/2025.acl-industry.34.pdf
+P544,Scopus,A,Transfer only,"No, inherited",Feed counterexamples into iterative synthesis,1,https://arxiv.org/pdf/2309.16436
+P545,Scopus,M,Solver formulation,Yes,The reported 90.5 belongs to Pass@3. The estimator uses multiple samples and is not a first-run percentage.,5 6,https://doi.org/10.1145/3788731.3788734
+P546,Scopus,M,Solver formulation,Yes,Identical normalized assertions are a representation test. A different logical rewrite can fail.,4 5 7,https://doi.org/10.1016/j.infsof.2026.108229
+P547,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1016/j.eswa.2026.132748
+P548,Scopus,V,Extended scope only,Yes,Equivalence and tightening are distinct. Timeouts lead to operational rejection and do not constitute counterexamples.,2 5,https://doi.org/10.1109/ICSME67971.2026.00019
+P549,Scopus,M,Solver formulation,Yes,Successful compilation did not establish a conclusive solver verdict. Keep formula complexity as a limitation.,3 4 7,https://cs.nyu.edu/~wies/publ/hotnets25.pdf
+P551,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://aclanthology.org/2025.naacl-long.124.pdf
+P552,Scopus,I,Compiled or hybrid,Yes,Boolean fault-tree modeling and cut-set computation are evaluated together. Isolated formalization accuracy requires separate evidence.,2 4 5,https://doi.org/10.1109/AIVRV67401.2025.11350558
+P553,Scopus,I,Compiled or hybrid,Yes,The user approves edits before planning resumes. Success concerns the modified problem.,4 5 8,https://arxiv.org/pdf/2605.28666
+P558,Scopus,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://ojs.aaai.org/index.php/AAAI/article/download/35374/37529
+P560,Scopus,A,Transfer only,"No, inherited",Assess proof consistency across circuits,1,https://agra.informatik.uni-bremen.de/doc/konf/VTS2026_LM.pdf
+P561,Scopus,I,Compiled or hybrid,Yes,Latent constraint inference is combined with deterministic evidence. Limit interpretation to the selected query protocol.,1 3 9,https://doi.org/10.1109/ISCTIS70043.2026.11571895
+P563,Scopus,A,Transfer only,"No, inherited",Separate syntax from semantics under language variation,1 4,https://arxiv.org/pdf/2509.04083
+P565,Scopus,X,Exclude,Yes,The LLM supplies high-level task templates for replanning. Checking the resulting actions under existing rules falls outside the model criterion.,1 3,https://www.svedbergopen.com/index.php/ijaiml/article/download/507/391
+P568,Scopus,M,Solver formulation,Yes,Compare test validity with and without an inferred constraint. Sample validity does not establish completeness.,1 6 7,https://arxiv.org/pdf/2601.15493
+P576,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1016/j.autcon.2026.107211
+P583,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.1016/j.asoc.2026.116751
+P585,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2311.15271
+P586,Scopus,A,Transfer only,Yes,The table separates constraint and decision-variable precision and recall from objective and constraint error. Component-level diagnostics transfer. Numerical findings belong to the available preprint.,1 7 28,https://arxiv.org/pdf/2510.16943
+P588,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1016/j.jhydrol.2026.135896
+P592,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2602.03070
+P593,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ISGTEUROPE62998.2024.10863790
+P595,Scopus,A,Transfer only,"No, inherited",Compare against independent benchmarks,10,https://mdpi-res.com/d_attachment/sensors/sensors-26-03844/article_deploy/sensors-26-03844.pdf
+P600,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/CASE69030.2026.11704252
+P604,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2605.02545
+P605,Scopus,X,Exclude,Yes,Page images show fixed tools solving predefined energy models with Gurobi. The agent selects tools. The checked workflow does not establish constraint generation.,1 3,https://doi.org/10.1109/APPEEC67771.2026.11750406
+P607,Scopus,A,Transfer only,"No, inherited",Reverse the roles of proposing and checking scenarios,2,https://arxiv.org/pdf/2607.20474
+P612,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2510.21436
+P613,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.11959/j.issn.2096-6652.ZNKX26070
+P618,Scopus,A,Transfer only,"No, inherited",Compare similarity and LLM verification,8,https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26cb/zhang26cb.pdf
+P623,Scopus,A,Transfer only,"No, inherited",Compare outcomes with and without validation,15,https://doi.org/10.1016/j.ecmx.2026.102500
+P631,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2303.08233
+P633,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/JIOT.2025.3643998
+P634,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.1109/LRA.2026.3723332
+P636,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ICPSAsia70813.2026.11692037
+P637,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://aclanthology.org/2026.findings-acl.690.pdf
+P645,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ICPIES69888.2026.11651022
+P647,Scopus,A,Transfer only,"No, inherited",Report structural and solution verification recall separately,8,https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26el/liu26el.pdf
+P653,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1016/j.aei.2025.104135
+P654,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/TVT.2026.3720280
+P658,Scopus,A,Transfer only,"No, inherited",Inspect extracted structure separately from interpreted solutions,2,https://doi.org/10.1109/BigDIA71496.2026.11684690
+P660,Scopus,A,Transfer only,"No, inherited",Audit beyond execution and objectives,6,https://doi.org/10.1007/s10489-026-07536-z
+P662,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1007/s40831-026-01473-4
+P665,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://arxiv.org/pdf/2603.27583
+P666,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.1016/j.knosys.2026.116143
+P668,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2511.19055
+P670,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ICCWorkshops63917.2026.11586597
+P673,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.1631/jzus.A2500629
+P677,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2511.02364
+P679,Scopus,A,Transfer only,"No, inherited",Check survival of hard constraints before coding,14,https://doi.org/10.1016/j.jmsy.2026.09.001
+P686,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://doi.org/10.1016/j.cie.2026.112464
+P691,Scopus,A,Transfer only,Yes,GPT-4 writes the constraint section of templated Python. Incremental feasibility tests track added rules. Retain incremental testing. Integer programming alone falls outside the specified solver families.,1 4,https://www.researchsquare.com/article/rs-5103823/latest.pdf
+P692,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2510.18428
+P696,Scopus,A,Transfer only,"No, inherited",Compare solved rates with accuracy and checks passed,32,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6471415
+P707,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://proceedings.neurips.cc/paper_files/paper/2025/file/31e89283741f8f70ad2290b5c197ae18-Paper-Conference.pdf
+P717,Scopus,X,Exclude,"No, inherited",Optimization work. No qualifying solver arm or distinct transferable model check identified in this pass.,,https://arxiv.org/pdf/2502.11102
+P723,Scopus,A,Transfer only,"No, inherited",Check errors and expected answer size during composition,2,https://arxiv.org/pdf/2512.17093
+P724,Scopus,A,Transfer only,"No, inherited",Replay feedback from answer mismatch,11,https://arxiv.org/pdf/2606.03269
+P725,Scopus,A,Transfer only,Yes,A GPT-4 formalization is illustrated. The data pipeline includes unverified items on page 6. No separate quantitative estimate for seed translation.,6 17 18,https://arxiv.org/pdf/2412.04857
+P727,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://arxiv.org/pdf/2601.10101
+P730,Scopus,M,Solver formulation,Yes,Use analytical reasoning results alongside the translator prompt on page 14. Ablations concern the agent system.,5 7 14,https://aclanthology.org/2026.findings-acl.233.pdf
+P731,Scopus,I,Compiled or hybrid,Yes,Formal checking relates cases to encoded legal rules. An external review of those rules is still needed.,1 10,https://arxiv.org/pdf/2512.12109
+P732,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://arxiv.org/pdf/2412.08805
+P734,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://www.scitepress.org/Papers/2026/144849/144849.pdf
+P736,Scopus,X,Exclude,"No, inherited","Evidence concerns existing constraints, solution generation, explanations or solver behavior. No evaluated LLM formulation established.",,https://www.jair.org/index.php/jair/article/download/21105/27257
+P738,Scopus,B,Background,Yes,The proposed architecture invokes SMT for verification and synthesis. No evaluated solver-facing translation identified in this short report.,1 2,https://dl.acm.org/doi/10.1145/3664646.3664776
+P739,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://ojs.aaai.org/index.php/AAAI/article/download/42335/46296
+P741,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://aclanthology.org/2026.semeval-1.276.pdf
+P742,Scopus,M,Solver formulation,Yes,The explicit SMT comparator qualifies. Keep the main ASP evaluations outside the direct stratum.,8 9,https://arxiv.org/pdf/2604.27960
+P743,Scopus,A,Transfer only,"No, inherited",Repeated validation of generated programs,8,https://arxiv.org/pdf/2502.09819
+P744,Scopus,A,Transfer only,Yes,The evaluated full optimization branch takes a disruption estimate into a deterministic model. Retain patch validation as adjacent evidence.,4 12 13,https://arxiv.org/pdf/2609.12863
+P745,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://aclanthology.org/2025.emnlp-main.1193.pdf
+P749,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://aclanthology.org/2024.findings-naacl.254.pdf
+P753,Scopus,M,Solver formulation,Yes,Translation mistakes are reported for CosmosQA. Model-count scores do not establish translation accuracy.,6 7 8,https://arxiv.org/pdf/2605.08011
+P756,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://aclanthology.org/2025.findings-naacl.317.pdf
+P757,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://arxiv.org/pdf/2606.14935
+P758,Scopus,M,Solver formulation,Yes,Retain the clinical-trial SMT route. Whole-system routing accuracy is a separate outcome.,8 15,https://aclanthology.org/2026.eacl-long.54.pdf
+P759,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://arxiv.org/pdf/2411.18564
+P761,Scopus,R,Modification or auxiliary condition,Yes,Conjectures are evaluated against proof goals after a baseline attempt. Utility is conditional on that selection.,10 24,https://arxiv.org/pdf/2603.03668
+P762,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/ICCUBEA69821.2026.11702045
+P764,Scopus,M,Solver formulation,Yes,Check generated models against language requirements. Inspect reference quality and coverage before inferring fidelity.,1 2 8,https://aclanthology.org/2026.findings-acl.795.pdf
+P766,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1109/CINTI67731.2025.11311789
+P767,Scopus,X,Exclude,"No, inherited","Primary task or artifact outside scope. No evaluated generated SAT, SMT or CP representation identified in this pass.",,https://doi.org/10.1016/j.jlp.2026.106159
+P768,Scopus,A,Transfer only,"No, inherited",Validate and refine reasoning,1 8,https://arxiv.org/pdf/2408.16081
+P770,Scopus,A,Transfer only,"No, inherited",Contrast diagnosis with answer-based feedback,1 6,https://arxiv.org/pdf/2608.08786
+P772,Scopus,X,Exclude,"No, inherited",Other reasoning or specification formalism. No eligible compilation path or transferable formulation check established.,,https://aclanthology.org/2026.acl-demo.66.pdf
+P773,Scopus,M,Solver formulation,Yes,Record erroneous UNSAT as events with repeated attempts. Affected unique puzzles cannot be reconstructed.,7 8,https://ai.meta.com/research/publications/logic-py-bridging-the-gap-between-llms-and-constraint-solvers/
+P775,Scopus,M,Solver formulation,Yes,Retain the SAT versus UNSAT classification design. Quarantine the reported overall percentage pending denominator clarification.,1 2 4,https://arxiv.org/pdf/2604.10341v1

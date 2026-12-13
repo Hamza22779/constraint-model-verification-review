@@ -1,0 +1,13 @@
+Table 15 study,ID,Reference,Link,Reading pages
+Xiao et al.,P002,5,https://doi.org/10.24963/ijcai.2025/1192,6
+Tian et al.,P012,6,https://doi.org/10.23919/CSMS.2026.0007,7
+Guo et al.,E2,7,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7204798,22–27
+Abdel-Rahman et al.,P013,17,https://doi.org/10.1109/ACCESS.2025.3618987,27
+CPJudgeBench,E6,9,https://aclanthology.org/2026.emnlp-main.1648.pdf,1 5 9
+ModelEquivBench,E7,8,https://arxiv.org/pdf/2607.29431v1,1
+SOVER,E8,10,https://aclanthology.org/2026.findings-emnlp.1886.pdf,1 6 8
+Li and Hai,E9,11,https://arxiv.org/pdf/2607.16646v2,1
+Voboril et al.,P235,4,https://doi.org/10.1613/jair.1.18965,2 5 8 15 18
+Danzinger and Musliu,P313,114,https://doi.org/10.4230/LIPIcs.CP.2026.17,3 8 19
+Hu et al.,P267,1,https://doi.org/10.1016/j.jmsy.2026.08.009,6 7 15
+Wu,P324,123,https://doi.org/10.3233/FAIA260737,1 5 7 8 9

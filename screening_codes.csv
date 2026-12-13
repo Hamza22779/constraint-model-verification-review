@@ -1,0 +1,17 @@
+Code,Count,Definition
+C1,31,Candidate for direct evidence on generating or assessing a solver model. Confirm representation and evaluation target.
+C2,5,Model transformation or additional constraint. Identify the preservation property required by the task.
+B1,46,Adjacent optimization formulation. Check transfer to discrete models or verification of their constraints.
+B2,38,Adjacent formal representation. Check the solver backend and whether a transferable semantic check is evaluated.
+U1,82,Unclear who creates the formal model. Verify whether the LLM specifies constraints or supplies data to a fixed model.
+U2,61,Formal reasoning or program checking. Determine whether generated constraints are themselves evaluated.
+U3,33,"Unclear representation. Check for a solver-ready encoding, rather than a direct answer or plan."
+V1,21,Background or competing synthesis. Compare its scope and check for separable original evidence.
+X1,24,"Solver design, testing or search guidance. No evaluation of fidelity to an intended formulation identified."
+X2,26,"Direct answer, assignment or plan evaluation. No generated constraint formulation identified."
+X3,48,Controls output or uses constraints as a tool. No model translation task identified.
+X4,297,"Different research task. No evidence in the screened metadata of LLM construction, revision or assessment of a solver model."
+X5,1,Proceedings metadata rather than an individual study.
+M1,61,Conference overview set aside before screening. Check individual papers separately.
+M2,1,Retracted record quarantined. Do not use as evidence.
+M3,1,Erratum retained for linkage to the corrected report.

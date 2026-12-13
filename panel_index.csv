@@ -1,0 +1,45 @@
+Panel,Section,Discussion page,Figure page
+1a,2.1. Identification and screening,6,7
+1b,2.1. Identification and screening,6,7
+1c,2.1. Identification and screening,6,7
+1d,2.1. Identification and screening,6,7
+2a,2.4. What the selection permits,9,10
+2b,2.4. What the selection permits,10,10
+3a,3.1. Why the distinction matters in scheduling,10,11
+3b,3.1. Why the distinction matters in scheduling,10,11
+4a,3.2. Where the literature is concentrated,12,14
+4b,3.2. Where the literature is concentrated,12,14
+4c,3.2. Where the literature is concentrated,13,14
+4d,3.2. Where the literature is concentrated,13,14
+5a,3.3. What changes as the generated object moves downstream?,15,16
+5b,3.3. What changes as the generated object moves downstream?,15,16
+6a,3.3. What changes as the generated object moves downstream?,17,18
+6b,3.3. What changes as the generated object moves downstream?,17,18
+7a,4.2. Aligning decisions before comparing formulas,23,25
+7b,4.3. Testing the two directions,24,25
+8a,"5.1. Matching the value, the optimizers or the ordering",28,30
+8b,"5.1. Matching the value, the optimizers or the ordering",29,30
+8c,"5.2. Redundancy, symmetry and streamlining",29,30
+9a,5.3. Repair changes the object under evaluation,32,33
+9b,5.3. Repair changes the object under evaluation,32,33
+10a,6.1. Stage I. Specify the decision and the permitted change,36,37
+10b,6.1. Stage I. Specify the decision and the permitted change,36,37
+10c,6.1. Stage I. Specify the decision and the permitted change,36,37
+11a,6.2. Stage II. Construct a test that could overturn the claim,38,39
+11b,6.2. Stage II. Construct a test that could overturn the claim,38,39
+12a,6.3. Stage III. Attach the conclusion to the returned version,41,42
+12b,6.3. Stage III. Attach the conclusion to the returned version,41,42
+13a,6.4. What can still be bounded when search stops?,44,44
+13b,6.4. What can still be bounded when search stops?,44,44
+13c,6.4. What can still be bounded when search stops?,44,44
+14a,7.3. How much information do simpler tests lose?,48,49
+14b,7.3. How much information do simpler tests lose?,48,49
+14c,7.3. How much information do simpler tests lose?,48,49
+15a,7.4. How sensitive are the findings to scope?,49,50
+15b,7.4. How sensitive are the findings to scope?,49,50
+16a,8.3. Which experiment would change the conclusion?,54,55
+16b,8.3. Which experiment would change the conclusion?,54,55
+16c,8.3. Which experiment would change the conclusion?,54,55
+16d,8.3. Which experiment would change the conclusion?,54,55
+16e,8.3. Which experiment would change the conclusion?,54,55
+14b,8.4. Structural parameters and verification cost,57,49

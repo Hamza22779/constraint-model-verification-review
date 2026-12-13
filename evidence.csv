@@ -1,0 +1,157 @@
+ID,Role,Focus,Key_page,Source
+E1,main,Formal relation or obligation,14,https://aclanthology.org/2026.emnlp-main.568.pdf
+E10,support,Reference quality,,https://aclanthology.org/2025.emnlp-main.907.pdf
+E11,support,Failure attribution,,https://arxiv.org/pdf/2606.28013v1
+E12,main,Finite test or replay,4,https://arxiv.org/pdf/2608.08127v2
+E6,main,Judge calibration,5,https://aclanthology.org/2026.emnlp-main.1648.pdf
+E7,support,Alignment and reformulation,,https://arxiv.org/pdf/2607.29431v1
+E8,main,Formal relation or obligation,8,https://aclanthology.org/2026.findings-emnlp.1886.pdf
+E9,support,Falsification and testing,,https://arxiv.org/pdf/2607.16646v2
+N1,support,Falsification and testing,,https://arxiv.org/pdf/2602.15983v6
+N10,support,Alignment and reformulation,,https://arxiv.org/pdf/2510.15969v2
+N11,support,Failure attribution,,https://arxiv.org/pdf/2308.12923v1
+N15,main,Formal relation or obligation,14,https://arxiv.org/pdf/2612.02965v1
+N2,support,Failure attribution,,https://arxiv.org/pdf/2605.23966v1
+N3,support,Reference quality,,https://arxiv.org/pdf/2604.01455v1
+N4,support,Falsification and testing,,https://arxiv.org/pdf/2511.16383v2
+N5,support,Alignment and reformulation,,https://arxiv.org/pdf/2502.14760v2
+N6,support,Failure attribution,,https://arxiv.org/pdf/2611.33351v1
+N8,support,Pipeline boundaries,,https://arxiv.org/pdf/2308.01589v1
+N9,support,Reference quality,,https://arxiv.org/pdf/2508.03117v1
+P005,support,Repair and proof,,https://aclanthology.org/2024.emnlp-main.172.pdf
+P008,main,Formal relation or obligation,3,https://chentaolue.github.io/pub-papers/ASE24.pdf
+P013,support,Alignment and reformulation,,https://doi.org/10.1109/ACCESS.2025.3618987
+P042,support,Reference quality,,https://arxiv.org/pdf/2406.06555
+P045,main,Task outcome,5,https://aclanthology.org/2024.alta-1.4.pdf
+P049,support,Repair and proof,,https://arxiv.org/pdf/2509.11572
+P066,main,Status or diagnosis,16,https://doi.org/10.1016/j.nucengdes.2026.115242
+P077,main,Task outcome,9,https://aclanthology.org/2025.emnlp-main.809.pdf
+P087,main,Task outcome,10,https://arxiv.org/pdf/2501.14540
+P110,extension,Status or diagnosis,7,https://aclanthology.org/2024.naacl-long.416.pdf
+P118,support,Falsification and testing,,https://arxiv.org/pdf/2601.21372
+P127,main,Task outcome,23,https://mdpi-res.com/d_attachment/applsci/applsci-15-06518/article_deploy/applsci-15-06518.pdf
+P145,main,Representation or source,25,https://doi.org/10.1007/s10601-024-09376-5
+P155,support,Pipeline boundaries,10,https://arxiv.org/pdf/2609.00859
+P157,main,Task outcome,15,https://raw.githubusercontent.com/mlresearch/v306/main/assets/tian26m/tian26m.pdf
+P159,support,Repair and proof,,https://doi.org/10.18653/v1/2025.findings-emnlp.691
+P165,support,Reference quality,,https://arxiv.org/pdf/2604.19000
+P166,support,Falsification and testing,,https://doi.org/10.1016/j.robot.2026.105480
+P168,main,Task outcome,7,https://papers.neurips.cc/paper_files/paper/2025/file/30ff6279fb18304d3eac481970157430-Paper-Conference.pdf
+P171,support,Repair and proof,,https://aclanthology.org/2025.acl-long.867.pdf
+P177,support,Failure attribution,,https://arxiv.org/pdf/2607.04655
+P184,support,Reference quality,,https://doi.org/10.1016/j.engappai.2026.116810
+P189,main,Task outcome,4,https://aclanthology.org/2025.findings-emnlp.696.pdf
+P191,main,Formal relation or obligation,6,https://arxiv.org/pdf/2410.08047
+P202,main,Task outcome,4,https://doi.org/10.1109/IRASET68627.2026.11538595
+P211,extension,Formal relation or obligation,6,https://arxiv.org/pdf/2405.17216
+P212,main,Representation or source,4,https://ojs.aaai.org/index.php/AAAI/article/download/38445/42407
+P235,main,Search utility,15,https://jair.org/index.php/jair/article/download/18965/27237
+P237,main,Formal relation or obligation,23,https://drops.dagstuhl.de/storage/00lipics/lipics-vol307-cp2024/LIPIcs.CP.2024.20/LIPIcs.CP.2024.20.pdf
+P240,main,Representation or source,5,https://arxiv.org/pdf/2511.14334v2
+P245,support,Falsification and testing,,https://doi.org/10.1016/j.aei.2026.105299
+P247,main,Search utility,3,https://doi.org/10.1109/NSE66660.2025.00010
+P248,main,Finite test or replay,13,https://doi.org/10.1016/j.infsof.2026.108326
+P261,support,Falsification and testing,,https://doi.org/10.1109/TASE.2026.3727075
+P267,main,Representation or source,15,https://doi.org/10.1016/j.jmsy.2026.08.009
+P270,main,Finite test or replay,4,https://doi.org/10.1109/ICSME64153.2025.00059
+P275,main,Status or diagnosis,2,https://dl.acm.org/doi/10.1145/3829641.3829667
+P276,support,Falsification and testing,,https://arxiv.org/pdf/2608.28880
+P277,main,Representation or source,9,https://doi.org/10.1109/FLLM67465.2025.11390901
+P279,main,Finite test or replay,9,https://ceur-ws.org/Vol-3812/paper13.pdf
+P287,main,Search utility,11,https://drops.dagstuhl.de/storage/00lipics/lipics-vol340-cp2025/LIPIcs.CP.2025.36/LIPIcs.CP.2025.36.pdf
+P303,main,Representation or source,13,https://www.jair.org/index.php/jair/article/download/19277/27266
+P311,main,Status or diagnosis,3,https://arxiv.org/pdf/2506.06052v1
+P312,main,Task outcome,8,https://doi.org/10.1109/ICWS72778.2026.00168
+P313,main,Formal relation or obligation,19,https://drops.dagstuhl.de/storage/00lipics/lipics-vol379-cp2026/LIPIcs.CP.2026.17/LIPIcs.CP.2026.17.pdf
+P314,support,Falsification and testing,,https://arxiv.org/pdf/2406.05572
+P324,main,Formal relation or obligation,5,https://doi.org/10.3233/FAIA260737
+P345,support,Alignment and reformulation,,https://arxiv.org/pdf/2504.13178
+P350,main,Representation or source,9,https://mdpi-res.com/d_attachment/machines/machines-14-01186/article_deploy/machines-14-01186.pdf
+P353,main,Status or diagnosis,9,https://drops.dagstuhl.de/storage/00lipics/lipics-vol341-sat2025/LIPIcs.SAT.2025.30/LIPIcs.SAT.2025.30.pdf
+P354,support,Failure attribution,,https://arxiv.org/pdf/2407.20513
+P356,main,Representation or source,17,https://arxiv.org/pdf/2312.06908v3
+P360,main,Representation or source,6,https://satcpdp25.github.io/submissions/satcpdp-25_paper_24.pdf
+P379,main,Task outcome,13,https://mdpi-res.com/d_attachment/software/software-05-00033/article_deploy/software-05-00033.pdf
+P394,main,Finite test or replay,3,https://ceur-ws.org/Vol-4149/paper4.pdf
+P402,support,Failure attribution,,https://mdpi-res.com/d_attachment/energies/energies-19-03817/article_deploy/energies-19-03817.pdf
+P407,main,Representation or source,20,https://arxiv.org/pdf/2609.23342
+P414,main,Search utility,5,https://doi.org/10.1109/CASE69030.2026.11704187
+P415,support,Alignment and reformulation,,https://eptcs.web.cse.unsw.edu.au/paper.cgi?ICLP2026.19.pdf
+P419,support,Failure attribution,4,https://arxiv.org/pdf/2410.20962
+P426,main,Status or diagnosis,10,https://aashishyadavally.github.io/assets/pdf/pub-icse2025-%282%29.pdf
+P437,main,Task outcome,2,https://doi.org/10.1002/hkj2.70061
+P451,support,Pipeline boundaries,4,https://arxiv.org/pdf/2607.09338
+P452,main,Task outcome,8,https://aclanthology.org/2025.naacl-long.176.pdf
+P461,main,Task outcome,8,https://aclanthology.org/2023.findings-emnlp.248.pdf
+P463,main,Formal relation or obligation,3,https://arxiv.org/pdf/2508.00419
+P464,main,Task outcome,10,https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1922508/pdf
+P468,main,Task outcome,6,https://aclanthology.org/2026.semeval-1.329.pdf
+P469,extension,Formal relation or obligation,2,https://arxiv.org/pdf/2512.09957
+P476,extension,Formal relation or obligation,6,https://dl.acm.org/doi/10.1145/3831600.3831609
+P478,main,Finite test or replay,8,https://doi.org/10.1145/3786583.3786917
+P483,main,Representation or source,7,https://arxiv.org/pdf/2601.06181v1
+P487,support,Falsification and testing,,https://mdpi-res.com/d_attachment/ai/ai-07-00267/article_deploy/ai-07-00267.pdf
+P489,main,Task outcome,5,https://aclanthology.org/2025.findings-acl.126.pdf
+P490,extension,Finite test or replay,2,https://arxiv.org/pdf/2606.21451
+P491,main,Formal relation or obligation,3,https://doi.org/10.1109/ECAI69016.2026.11613679
+P493,main,Task outcome,5,https://doi.org/10.1109/ICAICE68195.2025.11382455
+P496,main,Finite test or replay,2,https://aclanthology.org/2026.findings-acl.2112.pdf
+P497,main,Status or diagnosis,14,https://doi.org/10.1016/j.array.2026.100939
+P499,main,Task outcome,7,https://aclanthology.org/2025.tacl-1.61.pdf
+P500,main,Representation or source,6,https://doi.org/10.1109/ICWS67624.2025.00031
+P501,main,Task outcome,5,https://arxiv.org/pdf/2507.20491
+P502,extension,Formal relation or obligation,2,https://agra.informatik.uni-bremen.de/doc/konf/DAC2024_KQ.pdf
+P506,main,Status or diagnosis,3,https://www.researchgate.net/profile/Mo-Fazelnia/publication/383395498_Translation_Titans_Reasoning_Challenges_Satisfiability-Aided_Language_Models_for_Detecting_Conflicting_Requirements/links/66f896a4f599e0392fa9a963/Translation-Titans-Reasoning-Challenges-Satisfiability-Aided-Language-Models-for-Detecting-Conflicting-Requirements.pdf
+P509,support,Pipeline boundaries,5,https://arxiv.org/pdf/2603.06114
+P510,main,Task outcome,4,https://philosophy.tabrizu.ac.ir/article_22498_ddf4961739d489ecf93bca81b98423c6.pdf
+P511,main,Task outcome,4,https://aclanthology.org/2026.semeval-1.17.pdf
+P518,main,Task outcome,19,https://aclanthology.org/2026.findings-acl.516.pdf
+P519,main,Status or diagnosis,2,https://doi.org/10.1109/DSA63982.2024.00036
+P522,main,Task outcome,4,https://arxiv.org/pdf/2602.11136
+P528,support,Pipeline boundaries,2,https://doi.org/10.1109/ICTAI66417.2025.00038
+P535,main,Representation or source,8,https://www.se-rwth.de/publications/Leveraging-Natural-Language-Processing-for-a-Consistency-Checking-Toolchain-of-Automotive-Requirements.pdf
+P536,support,Pipeline boundaries,,https://doi.org/10.1109/TC.2026.3732693
+P537,main,Status or diagnosis,8,https://arxiv.org/pdf/2506.16639v1
+P538,main,Task outcome,6,https://doi.org/10.1007/s11245-026-10431-4
+P540,main,Task outcome,7,https://arxiv.org/pdf/2506.04575
+P541,main,Formal relation or obligation,4,https://arxiv.org/pdf/2505.10966
+P542,main,Task outcome,9,https://arxiv.org/pdf/2509.12645
+P543,support,Pipeline boundaries,,https://aclanthology.org/2025.acl-industry.34.pdf
+P544,support,Falsification and testing,,https://arxiv.org/pdf/2309.16436
+P545,main,Task outcome,6,https://doi.org/10.1145/3788731.3788734
+P546,main,Representation or source,7,https://doi.org/10.1016/j.infsof.2026.108229
+P548,extension,Formal relation or obligation,5,https://doi.org/10.1109/ICSME67971.2026.00019
+P549,main,Representation or source,7,https://cs.nyu.edu/~wies/publ/hotnets25.pdf
+P552,main,Task outcome,5,https://doi.org/10.1109/AIVRV67401.2025.11350558
+P553,main,Task outcome,8,https://arxiv.org/pdf/2605.28666
+P560,support,Repair and proof,,https://agra.informatik.uni-bremen.de/doc/konf/VTS2026_LM.pdf
+P561,main,Status or diagnosis,9,https://doi.org/10.1109/ISCTIS70043.2026.11571895
+P563,support,Pipeline boundaries,,https://arxiv.org/pdf/2509.04083
+P568,main,Finite test or replay,6,https://arxiv.org/pdf/2601.15493
+P586,support,Failure attribution,28,https://arxiv.org/pdf/2510.16943
+P595,support,Falsification and testing,,https://mdpi-res.com/d_attachment/sensors/sensors-26-03844/article_deploy/sensors-26-03844.pdf
+P607,support,Falsification and testing,,https://arxiv.org/pdf/2607.20474
+P618,support,Alignment and reformulation,,https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26cb/zhang26cb.pdf
+P623,support,Falsification and testing,,https://doi.org/10.1016/j.ecmx.2026.102500
+P647,support,Failure attribution,,https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26el/liu26el.pdf
+P658,support,Failure attribution,,https://doi.org/10.1109/BigDIA71496.2026.11684690
+P660,support,Failure attribution,,https://doi.org/10.1007/s10489-026-07536-z
+P679,support,Reference quality,,https://doi.org/10.1016/j.jmsy.2026.09.001
+P691,support,Pipeline boundaries,4,https://www.researchsquare.com/article/rs-5103823/latest.pdf
+P696,support,Reference quality,,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6471415
+P723,support,Pipeline boundaries,,https://arxiv.org/pdf/2512.17093
+P724,support,Pipeline boundaries,,https://arxiv.org/pdf/2606.03269
+P725,support,Reference quality,17,https://arxiv.org/pdf/2412.04857
+P730,main,Task outcome,7,https://aclanthology.org/2026.findings-acl.233.pdf
+P731,main,Status or diagnosis,10,https://arxiv.org/pdf/2512.12109
+P742,main,Task outcome,8,https://arxiv.org/pdf/2604.27960
+P743,support,Falsification and testing,,https://arxiv.org/pdf/2502.09819
+P744,support,Pipeline boundaries,12,https://arxiv.org/pdf/2609.12863
+P753,main,Representation or source,7,https://arxiv.org/pdf/2605.08011
+P758,main,Task outcome,15,https://aclanthology.org/2026.eacl-long.54.pdf
+P761,main,Search utility,24,https://arxiv.org/pdf/2603.03668
+P764,main,Finite test or replay,2,https://aclanthology.org/2026.findings-acl.795.pdf
+P768,support,Repair and proof,,https://arxiv.org/pdf/2408.16081
+P770,support,Failure attribution,,https://arxiv.org/pdf/2608.08786
+P773,main,Status or diagnosis,8,https://ai.meta.com/research/publications/logic-py-bridging-the-gap-between-llms-and-constraint-solvers/
+P775,main,Status or diagnosis,2,https://arxiv.org/pdf/2604.10341v1
